@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "1023160463166",
+    "firebase_url": "https://pmobfb331-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "pmobfb331",
+    "storage_bucket": "pmobfb331.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1023160463166:android:12fa835338605caf5e466f",
+        "android_client_info": {
+          "package_name": "com.jawahirul.prak8_331"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBd8N-yqT-cC0-NwJGvFwOSCeJBm50e8tM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
